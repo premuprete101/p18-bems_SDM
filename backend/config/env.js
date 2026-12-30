@@ -26,6 +26,8 @@ const corsOrigins = (process.env.CORS_ORIGIN || 'http://localhost:4000,http://12
   .map((s) => s.trim())
   .filter(Boolean);
 
+const defaultPublicUrl = isProd || process.env.VERCEL ? 'https://p18-bems.vercel.app' : 'http://localhost:4000';
+
 module.exports = {
   port: Number(process.env.PORT) || 4000,
   nodeEnv: process.env.NODE_ENV || 'development',
@@ -35,7 +37,7 @@ module.exports = {
   jwtSecret: process.env.JWT_SECRET || 'p18-local-dev-jwt-secret-change-before-production-2026',
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '8h',
   corsOrigins,
-  publicSiteUrl: (process.env.PUBLIC_SITE_URL || 'http://localhost:4000').replace(/\/+$/, ''),
+  publicSiteUrl: (process.env.PUBLIC_SITE_URL || defaultPublicUrl).replace(/\/+$/, ''),
   // Live site par demo accounts kabhi nahi bante
   seedDemoData: !isProd && !process.env.VERCEL && process.env.SEED_DEMO_DATA !== 'false',
   aiApiKey: process.env.AI_API_KEY ? process.env.AI_API_KEY.trim() : '',

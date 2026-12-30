@@ -3,18 +3,81 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FAQ — P18 Business &amp; Employee Management System</title>
-  <meta name="description" content="Frequently asked questions about P18 portals, role-based access control, rule-based AI insights, PostgreSQL storage, and demo evaluation." />
+  <title>FAQ — Roles, Security, Payroll &amp; Analytics | P18 BEMS</title>
+  <meta name="description" content="Find answers to frequently asked questions about P18 user roles, salary data privacy, rule-based business intelligence, demo data, and PostgreSQL deployment." />
+  <meta name="keywords" content="P18 FAQ, Role-Based Access Control, Employee Payroll Privacy, Rule-Based Analytics, Demo Workspace, PostgreSQL Deployment, P18 BEMS Help" />
+  <meta name="author" content="P18 Business &amp; Employee Management System" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="FAQ — P18 System" />
-  <meta property="og:description" content="Answers on P18 roles, security, payroll isolation, and analytics." />
+  <meta name="theme-color" content="#0F2942" />
+  <link rel="canonical" href="https://p18-bems.vercel.app/faq" />
+  <meta property="og:site_name" content="P18 Business &amp; Employee Management System" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="/assets/images/og-cover.svg" />
+  <meta property="og:url" content="https://p18-bems.vercel.app/faq" />
+  <meta property="og:title" content="FAQ — Roles, Security, Payroll &amp; Analytics | P18 BEMS" />
+  <meta property="og:description" content="Answers on P18 roles, security, payroll isolation, and analytics." />
+  <meta property="og:image" content="https://p18-bems.vercel.app/assets/images/og-cover.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="P18 Business and Employee Management System preview banner" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FAQ — Roles, Security, Payroll &amp; Analytics | P18 BEMS" />
+  <meta name="twitter:description" content="Answers on P18 roles, security, payroll isolation, and analytics." />
+  <meta name="twitter:image" content="https://p18-bems.vercel.app/assets/images/og-cover.svg" />
+  <meta name="twitter:image:alt" content="P18 Business and Employee Management System preview banner" />
   <link rel="icon" type="image/svg+xml" href="/assets/images/p18-logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What roles exist in the P18 portal?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "P18 supports three strict server-enforced roles: ADMIN (full business, HR, finance, and inventory oversight), HR_MANAGER (employee records, attendance, leave approvals, tasks, and HR operations), and EMPLOYEE (personal attendance, tasks, leave applications, own payslips, and authorized documents)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does P18 protect employee salary and personal records?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Authorization is enforced on every Express API endpoint using signed JWT verification and active database role checks. An Employee account requesting another employee's profile, payroll record, or Admin business ledger receives an HTTP 403 Forbidden response."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does the AI Business Intelligence module calculate insights?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "By default, P18 runs a transparent rule-based analytics engine directly on stored PostgreSQL rows (revenue/expense trends, profit margin, task completion rates, and product reorder thresholds)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the data shown in the evaluation workspace real company data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Pre-seeded accounts, transactions, products, and payslips are clearly labeled [DEMO] for evaluation. You can disable demo seeding in production using SEED_DEMO_DATA=false."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is the database hosted and deployed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The backend runs on Node.js + Express and connects to managed PostgreSQL via DATABASE_URL (Render / Neon / Supabase) using SQL schema migrations, while automatically running embedded PostgreSQL locally if no external database URL is set."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="min-h-screen flex flex-col">
   <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-p18-navy focus:px-4 focus:py-2 focus:text-white">Skip to main content</a>
@@ -22,7 +85,7 @@
   <header class="sticky top-0 z-40 border-b border-p18-border bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
       <a href="/" class="flex items-center gap-3">
-        <img src="/assets/images/p18-logo.svg" alt="P18 geometric brand logo" width="38" height="38" class="h-9 w-9 rounded-lg" />
+        <img src="/assets/images/p18-logo.svg" alt="P18 Business and Employee Management System geometric logo" width="38" height="38" decoding="async" class="h-9 w-9 rounded-lg" />
         <div>
           <span class="block font-display text-lg font-extrabold tracking-tight text-p18-navy dark:text-white">P18</span>
           <span class="hidden text-[11px] font-medium text-p18-muted sm:block dark:text-slate-400">Manage Smarter. Grow Together.</span>
@@ -75,52 +138,64 @@
         </div>
       </div>
 
-      <div class="mt-6 space-y-3.5">
+      <h2 class="mt-8 font-display text-xl font-bold text-p18-navy dark:text-white">Common Questions &amp; Platform Details</h2>
+
+      <div class="mt-4 space-y-3.5">
         <div data-faq-item class="p18-card overflow-hidden">
-          <button type="button" data-faq-trigger aria-expanded="true" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
-            <span>What roles exist in the P18 portal?</span>
-            <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 rotate-180 text-p18-teal transition-transform"></i>
-          </button>
+          <h3>
+            <button type="button" data-faq-trigger aria-expanded="true" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
+              <span>What roles exist in the P18 portal?</span>
+              <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 rotate-180 text-p18-teal transition-transform"></i>
+            </button>
+          </h3>
           <div data-faq-panel class="border-t border-p18-border px-6 py-4 text-sm leading-relaxed text-slate-600 dark:border-slate-800 dark:text-slate-300">
             P18 supports three strict server-enforced roles: <strong>ADMIN</strong> (full business, HR, finance, and inventory oversight), <strong>HR_MANAGER</strong> (employee records, attendance, leave approvals, tasks, and HR operations), and <strong>EMPLOYEE</strong> (personal attendance, tasks, leave applications, own payslips, and authorized documents).
           </div>
         </div>
 
         <div data-faq-item class="p18-card overflow-hidden">
-          <button type="button" data-faq-trigger aria-expanded="false" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
-            <span>How does P18 protect employee salary and personal records?</span>
-            <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 text-p18-teal transition-transform"></i>
-          </button>
+          <h3>
+            <button type="button" data-faq-trigger aria-expanded="false" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
+              <span>How does P18 protect employee salary and personal records?</span>
+              <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 text-p18-teal transition-transform"></i>
+            </button>
+          </h3>
           <div data-faq-panel class="hidden border-t border-p18-border px-6 py-4 text-sm leading-relaxed text-slate-600 dark:border-slate-800 dark:text-slate-300">
             Authorization is enforced on every Express API endpoint using signed JWT verification and active database role checks. An Employee account requesting another employee's profile, payroll record, or Admin business ledger receives an HTTP 403 Forbidden response.
           </div>
         </div>
 
         <div data-faq-item class="p18-card overflow-hidden">
-          <button type="button" data-faq-trigger aria-expanded="false" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
-            <span>How does the AI Business Intelligence module calculate insights?</span>
-            <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 text-p18-teal transition-transform"></i>
-          </button>
+          <h3>
+            <button type="button" data-faq-trigger aria-expanded="false" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
+              <span>How does the AI Business Intelligence module calculate insights?</span>
+              <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 text-p18-teal transition-transform"></i>
+            </button>
+          </h3>
           <div data-faq-panel class="hidden border-t border-p18-border px-6 py-4 text-sm leading-relaxed text-slate-600 dark:border-slate-800 dark:text-slate-300">
             By default, P18 runs a transparent rule-based analytics engine directly on stored PostgreSQL rows (revenue/expense trends, profit margin, task completion rates, and product reorder thresholds). Projected figures are explicitly labeled as rule-based estimates — never fabricated predictions.
           </div>
         </div>
 
         <div data-faq-item class="p18-card overflow-hidden">
-          <button type="button" data-faq-trigger aria-expanded="false" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
-            <span>Is the data shown in the evaluation workspace real company data?</span>
-            <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 text-p18-teal transition-transform"></i>
-          </button>
+          <h3>
+            <button type="button" data-faq-trigger aria-expanded="false" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
+              <span>Is the data shown in the evaluation workspace real company data?</span>
+              <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 text-p18-teal transition-transform"></i>
+            </button>
+          </h3>
           <div data-faq-panel class="hidden border-t border-p18-border px-6 py-4 text-sm leading-relaxed text-slate-600 dark:border-slate-800 dark:text-slate-300">
             No. Pre-seeded accounts, transactions, products, and payslips are clearly labeled <strong>[DEMO]</strong> for evaluation. You can disable demo seeding in production using <code>SEED_DEMO_DATA=false</code>.
           </div>
         </div>
 
         <div data-faq-item class="p18-card overflow-hidden">
-          <button type="button" data-faq-trigger aria-expanded="false" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
-            <span>How is the database hosted and deployed?</span>
-            <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 text-p18-teal transition-transform"></i>
-          </button>
+          <h3>
+            <button type="button" data-faq-trigger aria-expanded="false" class="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-p18-navy dark:text-white">
+              <span>How is the database hosted and deployed?</span>
+              <i data-lucide="chevron-down" data-faq-chevron class="h-4 w-4 text-p18-teal transition-transform"></i>
+            </button>
+          </h3>
           <div data-faq-panel class="hidden border-t border-p18-border px-6 py-4 text-sm leading-relaxed text-slate-600 dark:border-slate-800 dark:text-slate-300">
             The backend runs on Node.js + Express and connects to managed PostgreSQL via <code>DATABASE_URL</code> (Render / Neon / Supabase) using SQL schema migrations, while automatically running embedded PostgreSQL locally if no external database URL is set.
           </div>

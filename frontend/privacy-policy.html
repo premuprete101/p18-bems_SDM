@@ -3,13 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — P18 Business &amp; Employee Management System</title>
-  <meta name="description" content="Privacy Policy for the P18 Business and Employee Management System covering session tokens, operational data, and role access." />
+  <title>Privacy Policy — Data Protection &amp; Role Access | P18 BEMS</title>
+  <meta name="description" content="Read the P18 Privacy Policy explaining operational data handling, bcrypt credential security, JWT session revocation, and strict employee role isolation." />
+  <meta name="keywords" content="P18 Privacy Policy, Data Protection, JWT Security, Role Isolation, Employee Data Privacy, P18 BEMS Governance" />
+  <meta name="author" content="P18 Business &amp; Employee Management System" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="Privacy Policy — P18" />
-  <meta property="og:description" content="Privacy Policy governing operational and employee portal data in P18." />
+  <meta name="theme-color" content="#0F2942" />
+  <link rel="canonical" href="https://p18-bems.vercel.app/privacy-policy" />
+  <meta property="og:site_name" content="P18 Business &amp; Employee Management System" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="/assets/images/og-cover.svg" />
+  <meta property="og:url" content="https://p18-bems.vercel.app/privacy-policy" />
+  <meta property="og:title" content="Privacy Policy — Data Protection &amp; Role Access | P18 BEMS" />
+  <meta property="og:description" content="Privacy Policy governing operational and employee portal data in P18." />
+  <meta property="og:image" content="https://p18-bems.vercel.app/assets/images/og-cover.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="P18 Business and Employee Management System preview banner" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Privacy Policy — Data Protection &amp; Role Access | P18 BEMS" />
+  <meta name="twitter:description" content="Privacy Policy governing operational and employee portal data in P18." />
+  <meta name="twitter:image" content="https://p18-bems.vercel.app/assets/images/og-cover.svg" />
+  <meta name="twitter:image:alt" content="P18 Business and Employee Management System preview banner" />
   <link rel="icon" type="image/svg+xml" href="/assets/images/p18-logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,7 +36,7 @@
   <header class="sticky top-0 z-40 border-b border-p18-border bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
       <a href="/" class="flex items-center gap-3">
-        <img src="/assets/images/p18-logo.svg" alt="P18 geometric brand logo" width="38" height="38" class="h-9 w-9 rounded-lg" />
+        <img src="/assets/images/p18-logo.svg" alt="P18 Business and Employee Management System geometric logo" width="38" height="38" decoding="async" class="h-9 w-9 rounded-lg" />
         <span class="font-display text-lg font-extrabold text-p18-navy dark:text-white">P18</span>
       </a>
       <nav aria-label="Main navigation" class="hidden items-center gap-7 md:flex">
@@ -66,29 +81,33 @@
 
         <section>
           <h2 class="font-display text-lg font-bold text-p18-navy dark:text-white">1. Information Processed</h2>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+          <h3 class="mt-2 text-sm font-semibold text-p18-navy dark:text-slate-200">Operational &amp; Account Records</h3>
+          <p class="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
             P18 stores only operational records required for business and employee management: contact form inquiries, user account credentials (hashed using bcrypt), attendance logs, leave applications, task records, payroll statements, and business ledger transactions.
           </p>
         </section>
 
         <section>
           <h2 class="font-display text-lg font-bold text-p18-navy dark:text-white">2. Authentication &amp; Session Data</h2>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+          <h3 class="mt-2 text-sm font-semibold text-p18-navy dark:text-slate-200">JWT Verification &amp; Revocation</h3>
+          <p class="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
             Signed JWT session tokens and optional HttpOnly authentication cookies are used strictly to verify authenticated sessions and enforce role-based access control. Logging out revokes the active token identifier on the server.
           </p>
         </section>
 
         <section>
           <h2 class="font-display text-lg font-bold text-p18-navy dark:text-white">3. Role Isolation &amp; Data Protection</h2>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+          <h3 class="mt-2 text-sm font-semibold text-p18-navy dark:text-slate-200">Portal Access Boundaries</h3>
+          <p class="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
             Employees can access only their own profile, attendance, assigned tasks, leave history, payslips, and authorized documents. Business financial reports and payroll administration are restricted to authorized HR Manager and Admin accounts.
           </p>
         </section>
 
         <section>
           <h2 class="font-display text-lg font-bold text-p18-navy dark:text-white">4. Privacy Contact</h2>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            For data access or removal requests, contact: <span class="font-mono text-xs text-p18-teal">[PLACEHOLDER: privacy@your-p18-domain.com]</span>.
+          <h3 class="mt-2 text-sm font-semibold text-p18-navy dark:text-slate-200">Data Access &amp; Removal Requests</h3>
+          <p class="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            For data access or removal requests, contact: <span class="break-words font-mono text-xs text-p18-teal">[PLACEHOLDER: privacy@your-p18-domain.com]</span>.
           </p>
         </section>
       </div>

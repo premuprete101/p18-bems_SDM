@@ -147,6 +147,10 @@ if (fs.existsSync(frontendDir)) {
     });
   }
 
+  app.use('/assets', express.static(path.join(frontendDir, 'assets'), {
+    maxAge: env.isProd || process.env.VERCEL ? '1d' : 0,
+    etag: true
+  }));
   app.use(express.static(frontendDir, { extensions: ['html'] }));
 
   app.use((req, res) => {
