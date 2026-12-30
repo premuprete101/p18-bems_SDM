@@ -1,0 +1,39 @@
+{
+  "name": "p18-bems",
+  "version": "1.0.0",
+  "description": "P18 Business & Employee Management System - Public Brand Website and Role-Based SaaS Platform",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install",
+    "build:css": "tailwindcss -i ./frontend/assets/css/input.css -o ./frontend/assets/css/styles.css --minify",
+    "build:vendor": "node scripts/copy-vendor.js",
+    "build": "npm run build:vendor && npm run build:css",
+    "migrate": "node backend/migrations/runner.js",
+    "seed": "node backend/seeds/runSeed.js",
+    "create-business": "node backend/scripts_create_business.js",
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "test:api": "node tests/api.test.js",
+    "test:e2e": "node tests/e2e.test.js"
+  },
+  "devDependencies": {
+    "chart.js": "^4.4.7",
+    "lucide": "^0.469.0",
+    "playwright-core": "^1.49.1",
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.2.15",
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

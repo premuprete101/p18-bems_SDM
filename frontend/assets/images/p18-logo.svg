@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="P18 Brand Geometric Logo">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0F2942"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" stroke="#1E4B75" stroke-width="2"/>
+  <!-- Modular geometric 'P' stem and precision arch -->
+  <path d="M18 46V18H31C36.5228 18 41 22.4772 41 28C41 33.5228 36.5228 38 31 38H24" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Teal node representing unified people & operations ('18' motif anchor) -->
+  <circle cx="44" cy="44" r="7" fill="#0D9488"/>
+  <path d="M44 40.5V47.5M40.5 44H47.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

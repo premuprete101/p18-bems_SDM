@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Local Database & Runtime Data
+data/
+backend/data/
+*.log
+npm-debug.log*
+
+# Test Artifacts & Temporary Files
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db

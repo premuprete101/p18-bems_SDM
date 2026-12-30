@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions — P18 Business &amp; Employee Management System</title>
+  <meta name="description" content="Terms and Conditions governing use of the P18 Business and Employee Management System portal and demonstration environment." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Terms &amp; Conditions — P18" />
+  <meta property="og:description" content="Terms and Conditions governing P18 platform usage and demo data disclosures." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/images/og-cover.svg" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/p18-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-p18-navy focus:px-4 focus:py-2 focus:text-white">Skip to main content</a>
+  <header class="sticky top-0 z-40 border-b border-p18-border bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/assets/images/p18-logo.svg" alt="P18 geometric brand logo" width="38" height="38" class="h-9 w-9 rounded-lg" />
+        <span class="font-display text-lg font-extrabold text-p18-navy dark:text-white">P18</span>
+      </a>
+      <nav aria-label="Main navigation" class="hidden items-center gap-7 md:flex">
+        <a href="/" data-nav-link class="text-sm font-medium">Home</a>
+        <a href="/about" data-nav-link class="text-sm font-medium">About P18</a>
+        <a href="/features" data-nav-link class="text-sm font-medium">Features</a>
+        <a href="/contact" data-nav-link class="text-sm font-medium">Contact</a>
+        <a href="/faq" data-nav-link class="text-sm font-medium">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-2.5">
+        <button type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border bg-white text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300">
+          <i data-lucide="moon" data-theme-icon="moon" class="h-4 w-4"></i>
+          <i data-lucide="sun" data-theme-icon="sun" class="hidden h-4 w-4"></i>
+        </button>
+        <a href="/login" data-auth-cta class="p18-btn-primary hidden sm:inline-flex">Portal Login</a>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border bg-white text-slate-700 md:hidden dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">
+          <i data-lucide="menu" data-menu-icon="open" class="h-5 w-5"></i>
+          <i data-lucide="x" data-menu-icon="close" class="hidden h-5 w-5"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden border-t border-p18-border bg-white px-4 py-4 md:hidden dark:border-slate-800 dark:bg-slate-950">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-3">
+        <a href="/" class="rounded-lg px-3 py-2 text-sm font-medium">Home</a>
+        <a href="/about" class="rounded-lg px-3 py-2 text-sm font-medium">About P18</a>
+        <a href="/features" class="rounded-lg px-3 py-2 text-sm font-medium">Features</a>
+        <a href="/contact" class="rounded-lg px-3 py-2 text-sm font-medium">Contact</a>
+        <a href="/faq" class="rounded-lg px-3 py-2 text-sm font-medium">FAQ</a>
+        <a href="/login" data-auth-cta class="p18-btn-primary mt-1 w-full justify-center">Portal Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1 py-14">
+    <article class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <div class="p18-card p-6 sm:p-10 space-y-6">
+        <header>
+          <span class="text-xs font-bold uppercase tracking-wider text-p18-teal">Legal &amp; Terms</span>
+          <h1 class="mt-2 font-display text-3xl font-extrabold text-p18-navy dark:text-white">Terms &amp; Conditions</h1>
+          <p class="mt-2 text-xs text-p18-muted dark:text-slate-400">Effective Date: December 2026 | Jurisdiction: [PLACEHOLDER: Insert Governing Jurisdiction]</p>
+        </header>
+
+        <section>
+          <h2 class="font-display text-lg font-bold text-p18-navy dark:text-white">1. Authorized Portal Use</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            Access to the P18 dashboard is restricted to authenticated Admin, HR Manager, and Employee users. Users must safeguard account credentials and operate strictly within assigned role permissions.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-lg font-bold text-p18-navy dark:text-white">2. Rule-Based Analytics Disclaimer</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            Insights and trend projections generated by the P18 Business Intelligence module are mathematical estimates derived from stored operational records and do not constitute certified accounting or legal advice.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-lg font-bold text-p18-navy dark:text-white">3. Evaluation / Demo Records</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            Sample records labeled <strong>[DEMO]</strong> are provided solely for application testing and verification. Replace or disable demo data before live organizational use.
+          </p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="border-t border-p18-border bg-white py-8 text-xs text-p18-muted dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
+      <p>&copy; 2026 P18.</p>
+      <div class="flex gap-5"><a href="/" class="hover:text-p18-teal">Home</a><a href="/privacy-policy" class="hover:text-p18-teal">Privacy Policy</a><a href="/contact" class="hover:text-p18-teal">Contact</a></div>
+    </div>
+  </footer>
+
+  <script src="/assets/vendor/lucide.min.js" defer></script>
+  <script src="/assets/js/config.js" defer></script>
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/api.js" defer></script>
+  <script src="/assets/js/public.js" defer></script>
+</body>
+</html>

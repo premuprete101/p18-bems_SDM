@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: p18-bems-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/public/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_SSL
+        value: "true"
+      - key: SEED_DEMO_DATA
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 8h
+      - key: CORS_ORIGIN
+        value: https://p18-bems.vercel.app
+      - key: PUBLIC_SITE_URL
+        value: https://p18-bems.vercel.app
+      - key: DATABASE_URL
+        fromDatabase:
+          name: p18-bems-db
+          property: connectionString
+
+databases:
+  - name: p18-bems-db
+    plan: free
+    databaseName: p18_bems
+    user: p18_user

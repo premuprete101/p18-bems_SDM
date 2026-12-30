@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P18 — Business &amp; Employee Management System | Manage Smarter. Grow Together.</title>
+  <meta name="description" content="P18 is a unified Business and Employee Management System combining admin operations, HR workflows, employee self-service, and rule-based business intelligence." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="P18 Business &amp; Employee Management System" />
+  <meta property="og:description" content="Manage Smarter. Grow Together. Unified portals for business owners, HR managers, and employees." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/images/og-cover.svg" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/p18-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "P18 Business & Employee Management System",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Role-based SaaS platform for workforce attendance, leave management, task tracking, payroll, inventory, financial ledger, and rule-based business intelligence."
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/theme-custom.css" />
+  <script src="/assets/js/intro.js"></script>
+</head>
+<body class="min-h-screen flex flex-col">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-p18-navy focus:px-4 focus:py-2 focus:text-white">Skip to main content</a>
+
+  <header class="sticky top-0 z-40 border-b border-p18-border bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="/" class="flex items-center gap-3 focus:outline-none">
+        <img src="/assets/images/p18-logo.svg" alt="P18 geometric brand logo" width="38" height="38" class="h-9 w-9 rounded-lg" />
+        <div>
+          <span class="block font-display text-lg font-extrabold tracking-tight text-p18-navy dark:text-white">P18</span>
+          <span class="hidden text-[11px] font-medium text-p18-muted sm:block dark:text-slate-400">Manage Smarter. Grow Together.</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation" class="hidden items-center gap-7 md:flex">
+        <a href="/" data-nav-link class="text-sm font-medium text-slate-600 transition-colors hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">Home</a>
+        <a href="/about" data-nav-link class="text-sm font-medium text-slate-600 transition-colors hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">About P18</a>
+        <a href="/features" data-nav-link class="text-sm font-medium text-slate-600 transition-colors hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">Features</a>
+        <a href="/contact" data-nav-link class="text-sm font-medium text-slate-600 transition-colors hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">Contact</a>
+        <a href="/faq" data-nav-link class="text-sm font-medium text-slate-600 transition-colors hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border bg-white text-slate-600 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800">
+          <i data-lucide="moon" data-theme-icon="moon" class="h-4 w-4"></i>
+          <i data-lucide="sun" data-theme-icon="sun" class="hidden h-4 w-4"></i>
+        </button>
+        <a href="/login" data-auth-cta class="p18-btn-primary hidden sm:inline-flex">
+          <span>Portal Login</span>
+          <i data-lucide="arrow-right" class="h-4 w-4"></i>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border bg-white text-slate-700 md:hidden dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">
+          <i data-lucide="menu" data-menu-icon="open" class="h-5 w-5"></i>
+          <i data-lucide="x" data-menu-icon="close" class="hidden h-5 w-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-p18-border bg-white px-4 py-4 md:hidden dark:border-slate-800 dark:bg-slate-950">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-3">
+        <a href="/" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">Home</a>
+        <a href="/about" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">About P18</a>
+        <a href="/features" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">Features</a>
+        <a href="/contact" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">Contact</a>
+        <a href="/faq" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">FAQ</a>
+        <a href="/login" data-auth-cta class="p18-btn-primary mt-1 w-full justify-center">Portal Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1">
+    <!-- Hero Section -->
+    <section class="hx"><div class="hx-in">
+  <div><h1>Poora business, ek hi register me.</h1>
+    <p>Employees, attendance, leave, payroll aur hisaab. Admin, HR aur staff ko wahi dikhta hai jo unke kaam ka hai.</p>
+    <div class="hx-act"><a class="hx-go" href="/login">Sign in</a><a class="hx-alt" href="/features">Features dekhein</a></div></div>
+  <table class="hx-reg"><caption>Ek din ka kaam (example)</caption><tbody>
+    <tr><th>9:30</th><td>Staff ne check-in kiya</td><td>Employee</td></tr>
+    <tr><th>11:00</th><td>Leave request approve hui</td><td>HR</td></tr>
+    <tr><th>2:15</th><td>Naya task assign hua</td><td>HR</td></tr>
+    <tr><th>5:00</th><td>Kharcha aur kamaai dekhi</td><td>Admin</td></tr>
+  </tbody></table>
+</div></section>
+
+    <!-- Brand & Business Management Intro -->
+    <section class="rx py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center">
+          <h2 class="font-display text-3xl font-bold text-p18-navy dark:text-white">One Platform for Operations and People</h2>
+          <p class="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+            P18 brings daily workforce workflows and business tracking together in one structured web application. Instead of splitting attendance sheets, task boards, leave approvals, and financial logs across disconnected tools, every role works from one verified PostgreSQL source of truth.
+          </p>
+        </div>
+
+        <!-- Portal Overview -->
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <article class="p18-card flex flex-col justify-between p-6">
+            <div>
+              <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-p18-navy text-white dark:bg-slate-800 dark:text-teal-300">
+                <i data-lucide="shield" class="h-5 w-5"></i>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-p18-navy dark:text-white">Admin Portal</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                Complete oversight of employees, income and expense transactions, inventory levels, customer records, payroll management, and rule-based business intelligence.
+              </p>
+            </div>
+            <a href="/login" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-p18-teal hover:underline">
+              Sign in as Admin <i data-lucide="chevron-right" class="h-4 w-4"></i>
+            </a>
+          </article>
+
+          <article class="p18-card flex flex-col justify-between p-6">
+            <div>
+              <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-p18-teal text-white">
+                <i data-lucide="clipboard-check" class="h-5 w-5"></i>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-p18-navy dark:text-white">HR Manager Portal</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                Manage employee directory records, monitor daily attendance reports, approve or reject leave applications, assign team tasks, and publish company announcements.
+              </p>
+            </div>
+            <a href="/login" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-p18-teal hover:underline">
+              Sign in as HR Manager <i data-lucide="chevron-right" class="h-4 w-4"></i>
+            </a>
+          </article>
+
+          <article class="p18-card flex flex-col justify-between p-6">
+            <div>
+              <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-600 text-white">
+                <i data-lucide="briefcase" class="h-5 w-5"></i>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-p18-navy dark:text-white">Employee Portal</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                Personal self-service access to check in/out, review working hours, update assigned tasks, apply for leave, download personal payslips, and view authorized documents.
+              </p>
+            </div>
+            <a href="/login" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-p18-teal hover:underline">
+              Sign in as Employee <i data-lucide="chevron-right" class="h-4 w-4"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Features -->
+    <section class="fx border-y border-p18-border bg-white py-16 dark:border-slate-800 dark:bg-slate-900/40">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <h2 class="font-display text-3xl font-bold text-p18-navy dark:text-white">Core Platform Capabilities</h2>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Every module enforces server-side authorization and database validation.</p>
+          </div>
+          <a href="/features" class="p18-btn-secondary">View All Features</a>
+        </div>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="p18-card p-6">
+            <i data-lucide="clock" class="h-6 w-6 text-p18-teal"></i>
+            <h3 class="mt-3 font-display text-lg font-bold text-p18-navy dark:text-white">Attendance &amp; Hours Tracking</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Daily check-in/check-out logging, automatic working hour calculation, and 30-day team attendance reports.</p>
+          </div>
+          <div class="p18-card p-6">
+            <i data-lucide="calendar-check" class="h-6 w-6 text-p18-teal"></i>
+            <h3 class="mt-3 font-display text-lg font-bold text-p18-navy dark:text-white">Leave Workflow</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Submit leave requests with automatic day counts and instant status notifications upon HR or Admin review.</p>
+          </div>
+          <div class="p18-card p-6">
+            <i data-lucide="check-square" class="h-6 w-6 text-p18-teal"></i>
+            <h3 class="mt-3 font-display text-lg font-bold text-p18-navy dark:text-white">Task &amp; Daily Updates</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Assign prioritized tasks with deadlines, track completion percentages, and log daily work progress summaries.</p>
+          </div>
+          <div class="p18-card p-6">
+            <i data-lucide="receipt" class="h-6 w-6 text-p18-teal"></i>
+            <h3 class="mt-3 font-display text-lg font-bold text-p18-navy dark:text-white">Payroll &amp; Payslips</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Structured salary calculation with allowances, deductions, payment tracking, and private downloadable payslips.</p>
+          </div>
+          <div class="p18-card p-6">
+            <i data-lucide="bar-chart-3" class="h-6 w-6 text-p18-teal"></i>
+            <h3 class="mt-3 font-display text-lg font-bold text-p18-navy dark:text-white">Business Finance &amp; Inventory</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Customer directory, stock threshold tracking, income/expense ledgers, and dynamic Profit &amp; Loss reporting.</p>
+          </div>
+          <div class="p18-card p-6">
+            <i data-lucide="cpu" class="h-6 w-6 text-p18-teal"></i>
+            <h3 class="mt-3 font-display text-lg font-bold text-p18-navy dark:text-white">Rule-Based Intelligence</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Transparent linear trend estimates, low-stock warnings, task bottleneck checks, and actionable business alerts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits & CTA -->
+    <section class="cx py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="rounded-2xl bg-p18-navy p-8 text-white shadow-card sm:p-12 dark:border dark:border-slate-800 dark:bg-slate-900">
+          <div class="grid items-center gap-8 lg:grid-cols-12">
+            <div class="lg:col-span-8">
+              <h2 class="font-display text-2xl font-bold sm:text-3xl">Ready to evaluate the P18 workspace?</h2>
+              <p class="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
+                Explore the live role-based portals using our clearly marked demo accounts, or contact our team with integration and customization questions.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-3 lg:col-span-4 lg:justify-end">
+              <a href="/login" data-auth-cta class="p18-btn-teal px-5 py-3">Launch Portal</a>
+              <a href="/contact" class="inline-flex items-center justify-center rounded-lg border border-slate-500 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-p18-border bg-white py-12 dark:border-slate-800 dark:bg-slate-950">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <div class="flex items-center gap-2.5">
+            <img src="/assets/images/p18-logo.svg" alt="P18 brand mark" width="32" height="32" class="h-8 w-8 rounded-md" />
+            <span class="font-display text-lg font-extrabold text-p18-navy dark:text-white">P18</span>
+          </div>
+          <p class="mt-3 text-xs leading-relaxed text-p18-muted dark:text-slate-400">
+            P18 Business &amp; Employee Management System — Manage Smarter. Grow Together.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-p18-navy dark:text-slate-200">Website</h3>
+          <ul class="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+            <li><a href="/" class="hover:text-p18-teal">Home</a></li>
+            <li><a href="/about" class="hover:text-p18-teal">About P18</a></li>
+            <li><a href="/features" class="hover:text-p18-teal">Features</a></li>
+            <li><a href="/faq" class="hover:text-p18-teal">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-p18-navy dark:text-slate-200">Access &amp; Support</h3>
+          <ul class="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+            <li><a href="/login" class="hover:text-p18-teal">Portal Login</a></li>
+            <li><a href="/contact" class="hover:text-p18-teal">Contact Form</a></li>
+            <li><a href="/privacy-policy" class="hover:text-p18-teal">Privacy Policy</a></li>
+            <li><a href="/terms" class="hover:text-p18-teal">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-p18-navy dark:text-slate-200">Connect</h3>
+          <p class="mt-3 text-xs text-p18-muted dark:text-slate-400">[PLACEHOLDER: Configure official social URLs before live launch]</p>
+          <div class="mt-3 flex items-center gap-3">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub (Placeholder link)" title="Placeholder: Replace with your P18 GitHub repository URL" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border text-slate-600 hover:border-p18-teal hover:text-p18-teal dark:border-slate-700 dark:text-slate-300">
+              <i data-lucide="github" class="h-4 w-4"></i>
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (Placeholder link)" title="Placeholder: Replace with your P18 LinkedIn URL" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border text-slate-600 hover:border-p18-teal hover:text-p18-teal dark:border-slate-700 dark:text-slate-300">
+              <i data-lucide="linkedin" class="h-4 w-4"></i>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Placeholder link)" title="Placeholder: Replace with your P18 X profile URL" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border text-slate-600 hover:border-p18-teal hover:text-p18-teal dark:border-slate-700 dark:text-slate-300">
+              <i data-lucide="globe" class="h-4 w-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-p18-border pt-6 text-xs text-p18-muted sm:flex-row dark:border-slate-800 dark:text-slate-400">
+        <p>&copy; 2026 P18. All rights reserved. Sample portal records are clearly labeled [DEMO].</p>
+        <div class="flex gap-4">
+          <a href="/privacy-policy" class="hover:text-p18-teal">Privacy</a>
+          <a href="/terms" class="hover:text-p18-teal">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/vendor/lucide.min.js" defer></script>
+  <script src="/assets/js/config.js" defer></script>
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/api.js" defer></script>
+  <script src="/assets/js/public.js" defer></script>
+</body>
+</html>

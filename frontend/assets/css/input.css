@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-p18-bg text-p18-charcoal antialiased dark:bg-slate-950 dark:text-slate-100;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  *:focus-visible {
+    @apply outline-none ring-2 ring-p18-teal ring-offset-2 ring-offset-white dark:ring-offset-slate-950;
+  }
+}
+
+@layer components {
+  .p18-card {
+    @apply min-w-0 rounded-xl border border-p18-border bg-p18-card shadow-soft transition-shadow duration-200 dark:border-slate-800 dark:bg-slate-900;
+  }
+  .p18-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-p18-navy px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-150 hover:bg-p18-navy-soft active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60 dark:bg-p18-teal dark:hover:bg-p18-teal-light;
+  }
+  .p18-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-p18-border bg-white px-5 py-2.5 text-sm font-semibold text-p18-navy transition-all duration-150 hover:border-p18-teal hover:bg-slate-50 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-p18-teal-light dark:hover:bg-slate-800;
+  }
+  .p18-btn-teal {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-p18-teal px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-150 hover:bg-teal-700 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .p18-input {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-p18-charcoal placeholder:text-slate-400 transition-colors focus:border-p18-teal focus:outline-none focus:ring-2 focus:ring-p18-teal/20 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-500;
+  }
+  .p18-label {
+    @apply mb-1.5 block text-sm font-medium text-p18-charcoal dark:text-slate-200;
+  }
+  .p18-badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+  .p18-sidebar-link {
+    @apply flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-p18-navy dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white;
+  }
+  .p18-sidebar-link-active {
+    @apply bg-p18-navy text-white hover:bg-p18-navy hover:text-white dark:bg-p18-teal dark:text-white dark:hover:bg-p18-teal;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

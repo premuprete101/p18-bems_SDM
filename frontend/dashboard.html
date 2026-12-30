@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workspace Dashboard — P18 Business &amp; Employee Management System</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/p18-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <link rel="stylesheet" href="/assets/css/theme-custom.css" />
+</head>
+<body class="min-h-screen bg-p18-bg text-p18-charcoal dark:bg-slate-950 dark:text-slate-100">
+  <a href="#dashboard-main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-p18-navy focus:px-4 focus:py-2 focus:text-white">Skip to dashboard content</a>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div id="sidebar-backdrop" class="fixed inset-0 z-40 hidden bg-slate-900/50 backdrop-blur-xs lg:hidden" aria-hidden="true"></div>
+
+  <div class="flex min-h-screen">
+    <!-- Sidebar Navigation -->
+    <aside id="dashboard-sidebar" aria-label="Workspace navigation" class="fixed inset-y-0 left-0 z-50 flex w-64 -translate-x-full flex-col border-r border-p18-border bg-white transition-transform duration-200 lg:static lg:translate-x-0 dark:border-slate-800 dark:bg-slate-900">
+      <div class="flex items-center justify-between border-b border-p18-border px-5 py-4 dark:border-slate-800">
+        <a href="/" class="flex items-center gap-2.5">
+          <img src="/assets/images/p18-logo.svg" alt="P18 brand mark" width="34" height="34" class="h-8 w-8 rounded-lg" />
+          <div>
+            <span class="block font-display text-base font-extrabold text-p18-navy dark:text-white">P18 Portal</span>
+            <span id="sidebar-role-badge" class="block text-[11px] font-semibold uppercase tracking-wide text-p18-teal">Loading...</span>
+          </div>
+        </a>
+        <button id="sidebar-close-btn" type="button" aria-label="Close sidebar" class="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 lg:hidden dark:text-slate-400 dark:hover:bg-slate-800">
+          <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+      </div>
+
+      <nav id="sidebar-nav" class="flex-1 space-y-1 overflow-y-auto px-3 py-4"></nav>
+
+      <div class="border-t border-p18-border p-4 dark:border-slate-800">
+        <div class="rounded-lg bg-slate-50 p-3 dark:bg-slate-800/70">
+          <p id="sidebar-user-name" class="truncate text-sm font-semibold text-p18-navy dark:text-white">User</p>
+          <p id="sidebar-user-email" class="truncate text-xs text-p18-muted dark:text-slate-400">email</p>
+        </div>
+        <button id="logout-btn" type="button" class="mt-3 flex w-full items-center justify-center gap-2 rounded-lg border border-red-200 px-3 py-2 text-xs font-semibold text-red-700 transition-colors hover:bg-red-50 dark:border-red-900/60 dark:text-red-300 dark:hover:bg-red-950/40">
+          <i data-lucide="log-out" class="h-4 w-4"></i>
+          <span>Sign Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="flex min-w-0 flex-1 flex-col">
+      <header class="sticky top-0 z-30 flex items-center justify-between gap-3 border-b border-p18-border bg-white/95 px-4 py-3 backdrop-blur sm:px-6 dark:border-slate-800 dark:bg-slate-900/95">
+        <div class="flex min-w-0 items-center gap-3">
+          <button id="sidebar-open-btn" type="button" aria-label="Open navigation sidebar" aria-controls="dashboard-sidebar" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border text-slate-700 lg:hidden dark:border-slate-700 dark:text-slate-200">
+            <i data-lucide="menu" class="h-5 w-5"></i>
+          </button>
+          <div class="min-w-0">
+            <h1 id="page-heading" class="truncate font-display text-lg font-bold text-p18-navy sm:text-xl dark:text-white">Dashboard Overview</h1>
+          </div>
+          <span class="hidden rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-bold text-amber-800 sm:inline-flex dark:bg-amber-950 dark:text-amber-300">DEMO ENVIRONMENT</span>
+        </div>
+
+        <div class="relative flex items-center gap-2.5">
+          <button id="notif-toggle-btn" type="button" aria-expanded="false" aria-controls="notif-drawer" aria-label="Toggle notifications" class="relative inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
+            <i data-lucide="bell" class="h-4 w-4"></i>
+            <span id="notif-badge" class="hidden absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-red-600 px-1 text-[10px] font-bold text-white">0</span>
+          </button>
+
+          <button type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
+            <i data-lucide="moon" data-theme-icon="moon" class="h-4 w-4"></i>
+            <i data-lucide="sun" data-theme-icon="sun" class="hidden h-4 w-4"></i>
+          </button>
+
+          <!-- Notifications Popover -->
+          <div id="notif-drawer" role="region" aria-label="Notifications" class="hidden absolute right-0 top-12 z-40 w-80 max-w-[calc(100vw-2rem)] rounded-xl border border-p18-border bg-white shadow-card dark:border-slate-700 dark:bg-slate-900">
+            <div class="flex items-center justify-between border-b border-p18-border px-4 py-3 dark:border-slate-800">
+              <h2 class="text-sm font-bold text-p18-navy dark:text-white">Notifications</h2>
+              <button id="notif-read-all-btn" type="button" class="text-xs font-semibold text-p18-teal hover:underline">Mark all read</button>
+            </div>
+            <div id="notif-list" class="max-h-80 divide-y divide-p18-border overflow-y-auto dark:divide-slate-800">
+              <p class="p-4 text-xs text-p18-muted">Loading notifications...</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Toast Feedback Banner -->
+      <div id="dashboard-toast" role="status" aria-live="polite" class="hidden mx-4 mt-4 rounded-lg border px-4 py-3 text-sm font-medium sm:mx-6"></div>
+
+      <main id="dashboard-main" class="min-w-0 flex-1 p-4 sm:p-6">
+        <div id="dashboard-content" class="mx-auto min-w-0 max-w-7xl space-y-6">
+          <div class="p18-card p-8 text-center text-sm text-p18-muted">Loading your workspace...</div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Accessible Reusable Modal -->
+  <div id="p18-modal" role="dialog" aria-modal="true" aria-labelledby="p18-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs">
+    <div class="p18-card max-h-[90vh] w-full max-w-xl overflow-y-auto p-6 shadow-card">
+      <div class="flex items-center justify-between border-b border-p18-border pb-3 dark:border-slate-800">
+        <h2 id="p18-modal-title" class="font-display text-lg font-bold text-p18-navy dark:text-white">Modal</h2>
+        <button id="p18-modal-close" type="button" aria-label="Close modal" class="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+      </div>
+      <div id="p18-modal-body" class="mt-4"></div>
+    </div>
+  </div>
+
+  <script src="/assets/vendor/lucide.min.js" defer></script>
+  <script src="/assets/vendor/chart.umd.js" defer></script>
+  <script src="/assets/js/config.js" defer></script>
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/api.js" defer></script>
+  <script src="/assets/js/dashboard-renderers.js" defer></script>
+  <script src="/assets/js/dashboard.js" defer></script>
+</body>
+</html>

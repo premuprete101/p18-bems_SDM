@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="P18 Business and Employee Management System Social Preview">
+  <rect width="1200" height="630" fill="#0F2942"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#133250" stroke="#1E4973" stroke-width="2"/>
+  <rect x="116" y="130" width="88" height="88" rx="22" fill="#091A2B" stroke="#0D9488" stroke-width="3"/>
+  <path d="M142 194V154H162C170.284 154 177 160.716 177 169C177 177.284 170.284 184 162 184H150" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="179" cy="192" r="10" fill="#0D9488"/>
+  <text x="228" y="188" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1">P18</text>
+  <text x="116" y="290" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Business &amp; Employee Management System</text>
+  <text x="116" y="348" fill="#99F6E4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="500">Manage Smarter. Grow Together.</text>
+  <rect x="116" y="410" width="260" height="58" rx="12" fill="#0D9488"/>
+  <text x="150" y="447" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Admin &amp; HR Suite</text>
+  <rect x="396" y="410" width="276" height="58" rx="12" fill="#091A2B" stroke="#2D5B88" stroke-width="2"/>
+  <text x="430" y="447" fill="#E2E8F0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Employee Self-Service</text>
+  <rect x="692" y="410" width="290" height="58" rx="12" fill="#091A2B" stroke="#2D5B88" stroke-width="2"/>
+  <text x="726" y="447" fill="#E2E8F0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Rule-Based Analytics</text>
+</svg>

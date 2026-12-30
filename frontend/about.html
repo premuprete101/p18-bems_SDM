@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About P18 — Architecture, Mission &amp; Brand Principles</title>
+  <meta name="description" content="Learn about the P18 Business and Employee Management System: our mission, architectural principles, and transparent role-based design." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="About P18 — Business &amp; Employee Management System" />
+  <meta property="og:description" content="Unified operations and employee self-service built with clean security and transparent design." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/images/og-cover.svg" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/p18-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-p18-navy focus:px-4 focus:py-2 focus:text-white">Skip to main content</a>
+
+  <header class="sticky top-0 z-40 border-b border-p18-border bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/assets/images/p18-logo.svg" alt="P18 geometric brand logo" width="38" height="38" class="h-9 w-9 rounded-lg" />
+        <div>
+          <span class="block font-display text-lg font-extrabold tracking-tight text-p18-navy dark:text-white">P18</span>
+          <span class="hidden text-[11px] font-medium text-p18-muted sm:block dark:text-slate-400">Manage Smarter. Grow Together.</span>
+        </div>
+      </a>
+      <nav aria-label="Main navigation" class="hidden items-center gap-7 md:flex">
+        <a href="/" data-nav-link class="text-sm font-medium text-slate-600 hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">Home</a>
+        <a href="/about" data-nav-link class="text-sm font-medium text-slate-600 hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">About P18</a>
+        <a href="/features" data-nav-link class="text-sm font-medium text-slate-600 hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">Features</a>
+        <a href="/contact" data-nav-link class="text-sm font-medium text-slate-600 hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">Contact</a>
+        <a href="/faq" data-nav-link class="text-sm font-medium text-slate-600 hover:text-p18-navy dark:text-slate-300 dark:hover:text-white">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-2.5">
+        <button type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border bg-white text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300">
+          <i data-lucide="moon" data-theme-icon="moon" class="h-4 w-4"></i>
+          <i data-lucide="sun" data-theme-icon="sun" class="hidden h-4 w-4"></i>
+        </button>
+        <a href="/login" data-auth-cta class="p18-btn-primary hidden sm:inline-flex">Portal Login</a>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-p18-border bg-white text-slate-700 md:hidden dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">
+          <i data-lucide="menu" data-menu-icon="open" class="h-5 w-5"></i>
+          <i data-lucide="x" data-menu-icon="close" class="hidden h-5 w-5"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden border-t border-p18-border bg-white px-4 py-4 md:hidden dark:border-slate-800 dark:bg-slate-950">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-3">
+        <a href="/" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium">Home</a>
+        <a href="/about" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium">About P18</a>
+        <a href="/features" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium">Features</a>
+        <a href="/contact" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium">Contact</a>
+        <a href="/faq" data-nav-link class="rounded-lg px-3 py-2 text-sm font-medium">FAQ</a>
+        <a href="/login" data-auth-cta class="p18-btn-primary mt-1 w-full justify-center">Portal Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1 py-14 sm:py-18">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-p18-teal">About P18</span>
+        <h1 class="mt-2 font-display text-3xl font-extrabold text-p18-navy sm:text-4xl dark:text-white">
+          Built to unify business clarity and workforce empowerment.
+        </h1>
+        <p class="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+          P18 is a self-created Business and Employee Management System designed to give organizations a practical, secure digital headquarters without enterprise bloat.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-6 md:grid-cols-2">
+        <section class="p18-card p-6">
+          <h2 class="font-display text-xl font-bold text-p18-navy dark:text-white">Our Mission</h2>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            Provide business leaders, HR teams, and employees with clear, role-appropriate access to daily operational workflows — from attendance and task execution to financial visibility — backed by transparent security controls.
+          </p>
+        </section>
+
+        <section class="p18-card p-6">
+          <h2 class="font-display text-xl font-bold text-p18-navy dark:text-white">Design &amp; Security Principles</h2>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            Every workflow enforces server-side role verification, hashed credentials, parameterized PostgreSQL queries, and clean responsive design that stays legible across mobile, tablet, and desktop screens.
+          </p>
+        </section>
+      </div>
+
+      <section class="p18-card mt-8 p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-p18-border pb-4 dark:border-slate-800">
+          <h2 class="font-display text-xl font-bold text-p18-navy dark:text-white">Brand Profile &amp; Data Transparency</h2>
+          <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800 dark:bg-amber-950 dark:text-amber-300">HONESTY DISCLOSURE</span>
+        </div>
+        <div class="mt-5 grid gap-6 md:grid-cols-2">
+          <div>
+            <h3 class="text-sm font-bold text-p18-navy dark:text-white">Organization Details</h3>
+            <ul class="mt-2 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+              <li><strong>Brand Name:</strong> P18</li>
+              <li><strong>Platform:</strong> P18 Business &amp; Employee Management System</li>
+              <li><strong>Tagline:</strong> Manage Smarter. Grow Together.</li>
+              <li><strong>Company Background:</strong> <span class="font-mono text-xs text-p18-teal">[PLACEHOLDER: Add your official founding story &amp; registration details]</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-p18-navy dark:text-white">Demo Data Notice</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+              We do not invent corporate history, customer testimonials, or unverified financial claims. Inside the evaluation portal, all pre-seeded employees, ledger transactions, products, and payslips are explicitly marked <strong>[DEMO]</strong> and stored in the relational database for functional testing.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="border-t border-p18-border bg-white py-8 text-xs text-p18-muted dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
+      <p>&copy; 2026 P18 Business &amp; Employee Management System.</p>
+      <div class="flex flex-wrap gap-5">
+        <a href="/" class="hover:text-p18-teal">Home</a>
+        <a href="/features" class="hover:text-p18-teal">Features</a>
+        <a href="/contact" class="hover:text-p18-teal">Contact</a>
+        <a href="/privacy-policy" class="hover:text-p18-teal">Privacy Policy</a>
+        <a href="/terms" class="hover:text-p18-teal">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/vendor/lucide.min.js" defer></script>
+  <script src="/assets/js/config.js" defer></script>
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/api.js" defer></script>
+  <script src="/assets/js/public.js" defer></script>
+</body>
+</html>
